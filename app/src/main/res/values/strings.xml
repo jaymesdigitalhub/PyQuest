@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PyQuest</string>
+    <string name="tagline">Learn. Debug. Level Up.</string>
+    <string name="creator_credit">Created with care by Jaymes</string>
+</resources>
