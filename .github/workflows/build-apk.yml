@@ -32,10 +32,9 @@ jobs:
       - name: Accept Android SDK licences
         run: yes | sdkmanager --licenses
 
-      - name: Install Android SDK 37
+      - name: Check available Android 37 packages
         run: |
-          sdkmanager --channel=3 "platforms;android-37"
-          sdkmanager "build-tools;36.0.0"
+          sdkmanager --list --channel=3 | grep -i "android-37"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
